@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d0e15">
+<meta name="description" content="7T7 E-SPORTS — Bangladesh-born, globally minded esports team.">
+<title>7T7 E-SPORTS | Born To Compete</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Teko:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b0c10;
+  --card-bg: rgba(22, 24, 34, 0.75);
+  --red: #ff234d;
+  --red-glow: rgba(255, 35, 77, 0.4);
+  --blue-accent: #00f0ff;
+  --text: #f6f6fa;
+  --muted: #8e90a6;
+  --line: rgba(255, 255, 255, 0.08);
+  --font-heading: 'Teko', sans-serif;
+  --font-sub: 'Rajdhani', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 10% 10%, rgba(255, 35, 77, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(0, 240, 255, 0.08) 0%, transparent 40%);
+  background-attachment: fixed;
+}
+
+/* Header / Navbar */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.2rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(11, 12, 16, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  z-index: 1000;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.logo span { color: var(--red); }
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 2rem;
+  font-family: var(--font-sub);
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+  color: var(--red);
+  text-shadow: 0 0 10px var(--red-glow);
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+  position: relative;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: 6rem;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(180deg, #fff 30%, var(--muted));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.hero p {
+  font-family: var(--font-sub);
+  font-size: 1.5rem;
+  color: var(--red);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2.5rem;
+  background: var(--red);
+  color: #fff;
+  font-family: var(--font-sub);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 2px;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+  transition: all 0.3s ease;
+  box-shadow: 0 0 25px var(--red-glow);
+}
+
+.btn:hover {
+  background: #fff;
+  color: var(--bg);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.6);
+  transform: translateY(-3px);
+}
+
+/* Divisions Section */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 3rem;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--red);
+  margin: 0.5rem auto 0;
+  box-shadow: 0 0 12px var(--red);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--red), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.card:hover::before {
+  transform: translateX(100%);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255, 35, 77, 0.4);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), 0 0 20px var(--red-glow);
+}
+
+.card h3 {
+  font-family: var(--font-sub);
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-link {
+  font-family: var(--font-sub);
+  font-weight: 700;
+  color: var(--red);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: gap 0.3s ease;
+}
+
+.card-link:hover {
+  gap: 0.8rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 4rem; }
+  nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">7T7 <span>ESPORTS</span></div>
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="#divisions">Divisions</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Born To Compete</h1>
+  <p>Bangladesh-Born • Globally Minded</p>
+  <a href="#divisions" class="btn">Explore Squads</a>
+</section>
+
+<div class="container" id="divisions">
+  <h2 class="section-title">Gaming Divisions</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Naruto Gaming</h3>
+      <p>High-tier competitive lineup dominating battlegrounds with strategy and agility.</p>
+      <a href="#" class="card-link">View Roster &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Valorant Division</h3>
+      <p>Precision aiming and tactical execution on the global stage.</p>
+      <a href="#" class="card-link">View Roster &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>PUBG Mobile</h3>
+      <p>Champion squad driving adrenaline and securing chicken dinners.</p>
+      <a href="#" class="card-link">View Roster &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 7T7 E-SPORTS. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
